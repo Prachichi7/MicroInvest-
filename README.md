@@ -6,6 +6,16 @@ MicroInvest+ is a **fintech micro-investment simulation platform** that helps us
 Every time a user makes a transaction (say ₹237), the app rounds it up (₹240) and invests the spare ₹3 into a micro-investment pool like gold, mutual fund, or savings wallet.
 The project demonstrates how **small, consistent contributions** can grow over time using simple financial logic and data visualization.
 
+## 🔗 Live Demo
+
+🚀 Streamlit App:
+
+https://microinvest-3mmokycgb9prdra5hktyvl.streamlit.app/
+
+https://github.com/user-attachments/assets/89f9a624-8702-4e22-88f2-bbfb25af0514
+
+
+
 ---
 
 ## Problem Statement

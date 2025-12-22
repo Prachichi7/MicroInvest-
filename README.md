@@ -67,6 +67,3 @@ In India, many students and early-career earners hesitate to invest because:
 | Dataset | Daily Household Transactions (Kaggle) |
 
 ---
-
-## 📂 Project Structure
-
